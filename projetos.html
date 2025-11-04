@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projetos | ONG Conexão Solidária</title>
+    
+    <!-- CSS Modular -->
+    <link rel="stylesheet" href="css/main.css">
+    
+    <!-- JS (Menu e Modal) -->
+    <script src="js/main.js" defer></script>
+</head>
+<body class="site-wrapper">
+
+    <!-- Cabeçalho e Navegação -->
+    <header class="site-header">
+        <div class="container nav-container">
+            <!-- Logo -->
+            <h1 class="nav-logo">
+                <a href="index.html">ONG Conexão Solidária</a>
+            </h1>
+
+            <!-- Botão Hambúrguer (Mobile) -->
+            <button class="nav-toggle" id="nav-toggle" aria-label="Abrir menu">
+                <span class="hamburger-icon"></span>
+            </button>
+
+            <!-- Menu (Desktop e Mobile) -->
+            <nav class="nav-menu">
+                <ul class="nav-list" id="nav-list">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link">Início</a>
+                    </li>
+                    <li class="nav-item">
+                        <span class="nav-link dropdown-toggle">Sobre</span>
+                        <ul class="dropdown-menu">
+                            <li class="dropdown-item"><a href="index.html#sobre">Nossa Organização</a></li>
+                            <li class="dropdown-item"><a href="index.html#contato">Contato</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a href="projetos.html" class="nav-link active">Projetos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="cadastro.html" class="nav-link">Cadastro</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Conteúdo Principal -->
+    <main class="site-main">
+        <div class="container">
+
+            <h2 style="text-align: center; margin-bottom: var(--space-5);">Nossos Projetos e Como Ajudar</h2>
+
+            <!-- Grid de Projetos (Cards) -->
+            <div class="row">
+                
+                <!-- Card: Projeto 1 (6 colunas em MD) -->
+                <article class="col-md-6">
+                    <div class="card">
+                        <img 
+                            src="https://placehold.co/600x400/f59e0b/ffffff?text=Projeto+Alimentar" 
+                            alt="Voluntários distribuindo cestas básicas."
+                            class="card-img"
+                            onerror="this.src='https://placehold.co/600x400/f59e0b/ffffff?text=Erro+ao+carregar+imagem'"
+                        >
+                        <div class="card-body">
+                            <h3 class="card-title">Projeto Prato Cheio</h3>
+                            <!-- Badges/Tags -->
+                            <div class="tag-list" style="margin-bottom: var(--space-2);">
+                                <span class="tag tag-warning">Segurança Alimentar</span>
+                                <span class="tag tag-info">Comunidade</span>
+                            </div>
+                            <p class="card-text">
+                                Nosso projeto foca na arrecadação e distribuição de cestas básicas para famílias em situação de vulnerabilidade. Garantir o básico é o primeiro passo para a dignidade.
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card: Projeto 2 (6 colunas em MD) -->
+                <article class="col-md-6">
+                    <div class="card">
+                        <img 
+                            src="https://placehold.co/600x400/10b981/ffffff?text=Projeto+Educação" 
+                            alt="Crianças em uma sala de aula improvisada."
+                            class="card-img"
+                            onerror="this.src='https://placehold.co/600x400/10b981/ffffff?text=Erro+ao+carregar+imagem'"
+                        >
+                        <div class="card-body">
+                            <h3 class="card-title">Educação que Liberta</h3>
+                            <!-- Badges/Tags -->
+                            <div class="tag-list" style="margin-bottom: var(--space-2);">
+                                <span class="tag tag-success">Educação</span>
+                                <span class="tag tag-info">Jovens</span>
+                            </div>
+                            <p class="card-text">
+                                Acreditamos no poder transformador da educação. Este projeto oferece aulas de reforço, material escolar e acesso a cursos profissionalizantes para jovens.
+                            </p>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Seção: Como Ajudar (Layout de Grid) -->
+            <section class="row" style="margin-top: var(--space-5);">
+                
+                <!-- Voluntariado -->
+                <div class="col-md-6">
+                    <div style="background-color: var(--color-neutral-lightest); padding: var(--space-4); border-radius: var(--border-radius); box-shadow: var(--box-shadow); height: 100%;">
+                        <h3>Seja Voluntário</h3>
+                        <p>
+                            Seu tempo e talento são incrivelmente valiosos. Precisamos de voluntários para logística, ensino, administração e muito mais. Faça parte da mudança.
+                        </p>
+                        <a href="cadastro.html" class="btn btn-primary">
+                            Quero ser voluntário
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Doações -->
+                <div class="col-md-6">
+                    <div style="background-color: var(--color-secondary); color: var(--color-neutral-darkest); padding: var(--space-4); border-radius: var(--border-radius); box-shadow: var(--box-shadow); height: 100%;">
+                        <h3>Como Doar</h3>
+                        <p>
+                            Sua contribuição financeira nos permite manter nossos projetos ativos e expandir nosso alcance. Qualquer valor faz uma enorme diferença.
+                        </p>
+                        <div style="background-color: var(--color-neutral-lightest); padding: var(--space-3); border-radius: var(--border-radius); color: var(--color-neutral-darkest);">
+                            <p><strong>Chave PIX (CNPJ):</strong> 12.345.678/0001-99</p>
+                            <p style="margin-top: var(--space-1); margin-bottom: 0;"><strong>Banco:</strong> 001 - Banco do Brasil | <strong>Ag:</strong> 1234-5 | <strong>CC:</strong> 54321-0</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2025 ONG Conexão Solidária. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
